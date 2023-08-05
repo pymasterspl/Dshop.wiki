@@ -35,21 +35,25 @@ Install Git Flow:
 
 ```pip install git-flow```
 
+
 Start a New Feature:
 Begin working on a new feature in your Python project using Git Flow (you have to be on branch dev):
 
 ```git flow feature start my-new-feature```
 
+
 Make and Commit Changes:
 Add and commit changes to your new feature:
 
-```git add .
-git commit -m "Add new feature functionality"```
+```git add .```
+```git commit -m "Add new feature functionality"```
+
 
 Finish the Feature:
 When you're done with the feature, finish it using Git Flow:
 
 ```git flow feature finish my-new-feature```
+
 
 Push Changes:
 After finishing the feature, push your changes to the remote repository:
